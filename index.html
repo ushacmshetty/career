@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reality Weighted Decision System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Reality Weighted Decision System</h1>
+
+    <form action="/analyze" method="post">
+
+        <label>Daily Study Time</label>
+        <select name="time" required>
+            <option value="less">Less than 1 hour</option>
+            <option value="medium">1 - 2 hours</option>
+            <option value="high">More than 3 hours</option>
+        </select>
+
+        <label>Financial Condition</label>
+        <select name="finance" required>
+            <option value="low">Limited</option>
+            <option value="medium">Moderate</option>
+            <option value="high">Comfortable</option>
+        </select>
+
+        <label>Learning Consistency</label>
+        <select name="consistency" required>
+            <option value="low">Low</option>
+            <option value="medium">Moderate</option>
+            <option value="high">High</option>
+        </select>
+
+        <label>Skill Level</label>
+        <select name="skill" required>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+        </select>
+
+        <label>Personal Constraints</label>
+        <input type="text" name="constraint" placeholder="Health, family, job etc">
+
+        <button type="submit">Analyze</button>
+    </form>
+</div>
+
+</body>
+</html>
